@@ -3,7 +3,7 @@
 `cd ~/Documents/Projects/Zephyr/walnut-esp`
 
 ### Clone Zephyr
-`git clone `
+`git clone https://github.com/zephyrproject-rtos/zephyr.git`
 
 ### Clone mcuboot
 
