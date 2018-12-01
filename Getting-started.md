@@ -1,3 +1,8 @@
+## Install Zephyr
+TBD
+
+## Get the code
+
 ### Create project directory
 `mkdir -p ~/Documents/Projects/Zephyr/walnut-esp`<br/>
 `cd ~/Documents/Projects/Zephyr/walnut-esp`
