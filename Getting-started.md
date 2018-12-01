@@ -1,3 +1,5 @@
 ### Create project directory
-`mkdir ~/Documents/Projects/`
+`mkdir -p ~/Documents/Projects/Zephyr`
 ### Clone Zephyr
+`cd ~/Documents/Projects/Zephyr
+git clone`
