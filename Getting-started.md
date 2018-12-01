@@ -1,3 +1,3 @@
-Create project directory
+### Create project directory
 `mkdir ~/Documents/Projects/`
 ### Clone Zephyr
