@@ -29,4 +29,4 @@ Install the required tools:<br/>
 ### Clone mcuboot
 
 ### Clone the firmware
-`git clone `
+`git clone https://github.com/t21/walnut_zephyr.git`
